@@ -20,4 +20,4 @@ Data Analyst focused on transforming data into useful insights and increasingly 
 
 ## 📫 Connect with me
 
-LinkedIn: [[[your LinkedIn URL]](https://www.linkedin.com/in/renato-sandro/)](https://www.linkedin.com/in/renato-sandro/)
+LinkedIn:(https://www.linkedin.com/in/renato-sandro/)](https://www.linkedin.com/in/renato-sandro/)
